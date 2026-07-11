@@ -1,0 +1,6 @@
+{
+  "name": "SiteSense",
+  "description": "AI-powered construction site safety, machinery, and material real-time tracking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
